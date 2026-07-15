@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Feedback</title>
+    </head>
+    <body>
+        <header>
+            <h1>Notebook Hub Feedback Form</h1>
+            <p>Thank you for staying with us. Please provide feedback on your recent shopping experience.</p>
+        </header>
+        <main>
+            <form action="" method="post">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="name">Full name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </fieldset>
+                <fieldset>
+                    <legend>How was your experience?</legend>
+                <select name="rating" id="rating">
+                    <option value="1-star">1 star</option>
+                    <option value="2-stars">2 stars</option>
+                    <option value="3-stars">3 stars</option>
+                    <option value="4-stars">4 stars</option>
+                    <option value="5-stars" selected>5 stars</option>
+                </select>
+                </fieldset>
+                <fieldset>
+                    <legend>Your feedback</legend>   
+                    <textarea cols="30" rows="10" name="feedback" id="feedback"></textarea>
+                </fieldset>
+                <fieldset>
+                    <legend>Upload image</legend>
+                    <input type="file" id="image" name="image">
+                </fieldset>
+                <fieldset>
+                    <label for="date-created">Date created:</label>
+                    <input type="date" id="date-created" name="date-created">
+                </fieldset>
+                <button type="submit">Submit</button>
+            </form>
+        </main>
+    </body>
+</html>
